@@ -42,4 +42,10 @@ public class Constants {
                 GoBildaPinpointDriver.EncoderDirection.FORWARD;
         public static final double yawScalar = 1.0022;
     }
+
+    public static final class VisionConstants {
+        public static final String webcamName = "Webcam 1";
+        public static final int cameraWidth = 640;
+        public static final int cameraHeight = 480;
+    }
 }
