@@ -42,4 +42,9 @@ public class Constants {
                 GoBildaPinpointDriver.EncoderDirection.FORWARD;
         public static final double yawScalar = 1.0022;
     }
+
+    public static final class VisionConstants {
+        public static final String limelightName = "limelight";
+        public static final int pipeline = 0;
+    }
 }
